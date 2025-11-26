@@ -1,0 +1,58 @@
+﻿<Window x:Class="Compressage.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Compressage - ZIP &amp; Huffman (.keyce)"
+        Height="500" Width="800"
+        WindowStartupLocation="CenterScreen"
+        Background="Black">
+
+    <Grid Margin="10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="250"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Arborescence des fichiers -->
+        <TreeView x:Name="treeFiles" Grid.Column="0" Grid.Row="0" Margin="0,0,10,0"
+                  SelectedItemChanged="FolderTree_SelectedItemChanged"
+                  BorderBrush="#FFCED4DA" BorderThickness="1"
+                  Background="White"/>
+
+        <!-- Panneau de droite -->
+        <StackPanel Grid.Column="1" Grid.Row="0" Margin="10,0,0,0">
+            <TextBox x:Name="txtPath" Height="30" Margin="0,0,0,10" IsReadOnly="True"
+                     Background="#FFF1F3F5" BorderBrush="#FFCED4DA" BorderThickness="1"
+                     Padding="5"/>
+            <Label x:Name="lblStatus" Height="25" Content="Prêt à compresser..."
+                   Foreground="#FF495057" FontWeight="Bold"/>
+
+            <StackPanel Orientation="Horizontal" Margin="0,10,0,0" HorizontalAlignment="Left">
+                <Button Content="Compresser ZIP" Width="120" Margin="0,0,10,0"
+                        Click="Compress_Click"
+                        
+                        Background="#FF0D6EFD" Foreground="White"
+                        Padding="5"/>
+                <Button Content="Extraire ZIP" Width="144"
+                        Click="Extract_Click"
+                 
+                        Background="#FF198754" Foreground="White"
+                        Padding="5"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0,10,0,0" HorizontalAlignment="Left">
+                <Button Content="Compresser Huffman (.keyce)" Width="180" Margin="0,0,10,0"
+                        Click="HuffmanCompress_Click"
+                        Background="#FF0D6EFD" Foreground="White"
+                        Padding="5"/>
+                <Button Content="Décompresser Huffman (.keyce)" Width="180"
+                        Click="HuffmanDecompress_Click"
+                        Background="#FF198754" Foreground="White"
+                        Padding="5"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

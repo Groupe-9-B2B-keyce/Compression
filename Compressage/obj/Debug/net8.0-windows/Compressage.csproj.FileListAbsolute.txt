@@ -1,0 +1,57 @@
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\bin\Debug\net8.0-windows\Compressage.exe
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\bin\Debug\net8.0-windows\Compressage.deps.json
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\bin\Debug\net8.0-windows\Compressage.runtimeconfig.json
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\bin\Debug\net8.0-windows\Compressage.dll
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\bin\Debug\net8.0-windows\Compressage.pdb
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\obj\Debug\net8.0-windows\MainWindow.baml
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\obj\Debug\net8.0-windows\App.g.cs
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage_MarkupCompile.cache
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.g.resources
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.GeneratedMSBuildEditorConfig.editorconfig
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.AssemblyInfoInputs.cache
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.AssemblyInfo.cs
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.csproj.CoreCompileInputs.cache
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.dll
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\obj\Debug\net8.0-windows\refint\Compressage.dll
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.pdb
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.genruntimeconfig.cache
+D:\KEYCE\B2B\C# FMK\Compressage\Compressage\obj\Debug\net8.0-windows\ref\Compressage.dll
+C:\Users\ahmed\Desktop\Compressage\Compressage\bin\Debug\net8.0-windows\Compressage.exe
+C:\Users\ahmed\Desktop\Compressage\Compressage\bin\Debug\net8.0-windows\Compressage.deps.json
+C:\Users\ahmed\Desktop\Compressage\Compressage\bin\Debug\net8.0-windows\Compressage.runtimeconfig.json
+C:\Users\ahmed\Desktop\Compressage\Compressage\bin\Debug\net8.0-windows\Compressage.dll
+C:\Users\ahmed\Desktop\Compressage\Compressage\bin\Debug\net8.0-windows\Compressage.pdb
+C:\Users\ahmed\Desktop\Compressage\Compressage\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\ahmed\Desktop\Compressage\Compressage\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\ahmed\Desktop\Compressage\Compressage\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\ahmed\Desktop\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage_MarkupCompile.cache
+C:\Users\ahmed\Desktop\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.g.resources
+C:\Users\ahmed\Desktop\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ahmed\Desktop\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.AssemblyInfoInputs.cache
+C:\Users\ahmed\Desktop\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.AssemblyInfo.cs
+C:\Users\ahmed\Desktop\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.csproj.CoreCompileInputs.cache
+C:\Users\ahmed\Desktop\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.dll
+C:\Users\ahmed\Desktop\Compressage\Compressage\obj\Debug\net8.0-windows\refint\Compressage.dll
+C:\Users\ahmed\Desktop\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.pdb
+C:\Users\ahmed\Desktop\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.genruntimeconfig.cache
+C:\Users\ahmed\Desktop\Compressage\Compressage\obj\Debug\net8.0-windows\ref\Compressage.dll
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\bin\Debug\net8.0-windows\Compressage.exe
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\bin\Debug\net8.0-windows\Compressage.deps.json
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\bin\Debug\net8.0-windows\Compressage.runtimeconfig.json
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\bin\Debug\net8.0-windows\Compressage.dll
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\bin\Debug\net8.0-windows\Compressage.pdb
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage_MarkupCompile.cache
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.g.resources
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.AssemblyInfoInputs.cache
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.AssemblyInfo.cs
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.csproj.CoreCompileInputs.cache
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.dll
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\obj\Debug\net8.0-windows\refint\Compressage.dll
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.pdb
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\obj\Debug\net8.0-windows\Compressage.genruntimeconfig.cache
+C:\Users\ahmed\Desktop\projet C#\Compressage\Compressage\obj\Debug\net8.0-windows\ref\Compressage.dll

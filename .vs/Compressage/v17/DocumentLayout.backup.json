@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ahmed\\Desktop\\projet C#\\Compressage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3BF3144E-E2AC-48D1-8128-A00F27777E45}|Compressage\\Compressage.csproj|c:\\users\\ahmed\\desktop\\projet c#\\compressage\\compressage\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3BF3144E-E2AC-48D1-8128-A00F27777E45}|Compressage\\Compressage.csproj|solutionrelative:compressage\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BF3144E-E2AC-48D1-8128-A00F27777E45}|Compressage\\Compressage.csproj|c:\\users\\ahmed\\desktop\\projet c#\\compressage\\compressage\\huffmancompressor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BF3144E-E2AC-48D1-8128-A00F27777E45}|Compressage\\Compressage.csproj|solutionrelative:compressage\\huffmancompressor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BF3144E-E2AC-48D1-8128-A00F27777E45}|Compressage\\Compressage.csproj|c:\\users\\ahmed\\desktop\\projet c#\\compressage\\compressage\\ziphandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BF3144E-E2AC-48D1-8128-A00F27777E45}|Compressage\\Compressage.csproj|solutionrelative:compressage\\ziphandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BF3144E-E2AC-48D1-8128-A00F27777E45}|Compressage\\Compressage.csproj|c:\\users\\ahmed\\desktop\\projet c#\\compressage\\compressage\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BF3144E-E2AC-48D1-8128-A00F27777E45}|Compressage\\Compressage.csproj|solutionrelative:compressage\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HuffmanCompressor.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\Desktop\\projet C#\\Compressage\\Compressage\\HuffmanCompressor.cs",
+              "RelativeDocumentMoniker": "Compressage\\HuffmanCompressor.cs",
+              "ToolTip": "C:\\Users\\ahmed\\Desktop\\projet C#\\Compressage\\Compressage\\HuffmanCompressor.cs",
+              "RelativeToolTip": "Compressage\\HuffmanCompressor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:58:32.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ZipHandler.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\Desktop\\projet C#\\Compressage\\Compressage\\ZipHandler.cs",
+              "RelativeDocumentMoniker": "Compressage\\ZipHandler.cs",
+              "ToolTip": "C:\\Users\\ahmed\\Desktop\\projet C#\\Compressage\\Compressage\\ZipHandler.cs",
+              "RelativeToolTip": "Compressage\\ZipHandler.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAUwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:59:56.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ahmed\\Desktop\\projet C#\\Compressage\\Compressage\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Compressage\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\ahmed\\Desktop\\projet C#\\Compressage\\Compressage\\MainWindow.xaml",
+              "RelativeToolTip": "Compressage\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-22T22:44:39.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\Desktop\\projet C#\\Compressage\\Compressage\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Compressage\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ahmed\\Desktop\\projet C#\\Compressage\\Compressage\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Compressage\\MainWindow.xaml.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAxwNoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:44:31.116Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
